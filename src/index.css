@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased text-slate-900;
+  }
+  body {
+    @apply min-h-screen bg-stone-100 text-[15px] leading-relaxed text-slate-800;
+    background-image: radial-gradient(
+        ellipse 120% 80% at 50% -20%,
+        rgb(240 253 250 / 0.5),
+        transparent
+      ),
+      linear-gradient(to bottom, rgb(245 245 244), rgb(231 229 228));
+  }
+}
